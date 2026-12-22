@@ -1,6 +1,6 @@
 module github.com/upbound/provider-upbound
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/crossplane/crossplane-runtime/v2 v2.5.0
